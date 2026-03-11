@@ -65,7 +65,31 @@ const medicao2 = criarMedicao(
   95,
   new Date()
 );
+const medicao3 = criarMedicao(
+  3,
+  sensorMotorA,
+  115,
+  new Date()
+);
+const medicao4 = criarMedicao(
+  4,
+  sensorMotorA,
+  135,
+  new Date()
+);
+const medicao5 = criarMedicao(
+  5,
+  sensorMotorA,
+  155,
+  new Date()
+);
 console.log("=== MEDIÇÃO 1 ===");
 console.log(exibirMedicao(medicao1));
 console.log("=== MEDIÇÃO 2 ===");
 console.log(exibirMedicao(medicao2));
+console.log("=== MEDIÇÃO 3 ===");
+console.log(exibirMedicao(medicao3));
+console.log("=== MEDIÇÃO 4 ===");
+console.log(exibirMedicao(medicao4));
+console.log("=== MEDIÇÃO 5 ===");
+console.log(exibirMedicao(medicao5));
