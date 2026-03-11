@@ -1,6 +1,6 @@
-import { TipoSensor } from "./type/tipoSensor";
-import { Sensor } from "./type/sensor";
-import { StatusMedicao } from "./type/statusMedicao";
+import { TipoSensor } from "./types/tipoSensor";
+import { Sensor } from "./types/sensor";
+import { StatusMedicao } from "./types/statusMedicao";
 import { Medicao } from "./intefaces/medicao";
 
 const sensorMotorA: Sensor = {
